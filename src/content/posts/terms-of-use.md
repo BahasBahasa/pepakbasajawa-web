@@ -11,7 +11,7 @@ pubDate: '2025-07-12'
 
 Dengan mengakses dan menggunakan situs web PBJ Komplit ("Situs"), Anda menyetujui untuk terikat oleh Ketentuan Penggunaan ini. Jika Anda tidak menyetujui ketentuan ini, Anda tidak diperkenankan menggunakan Situs ini.
 
-PBJ Komplit dimiliki oleh Seto Elkahfi dan didistribusikan oleh Splitfire AB, Swedia. Ketentuan Penggunaan ini merupakan perjanjian antara Anda dan Splitfire AB.
+PBJ Komplit dimiliki oleh Seto Elkahfi dan didistribusikan oleh Splitfire AB, Swedia. Ketentuan Penggunaan ini merupakan perjanjian antara Anda dan Splitfire AB. Jika Ketentuan ini menyebut hak atau kewajiban PBJ Komplit, hak dan kewajiban tersebut dipegang oleh Splitfire AB.
 
 ## 2. Perubahan Ketentuan
 
