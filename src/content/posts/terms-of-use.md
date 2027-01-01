@@ -5,11 +5,13 @@ pubDate: '2025-07-12'
 
 # Ketentuan Penggunaan PBJ Komplit
 
-*Terakhir diperbarui: 12 Juli 2023*
+*Terakhir diperbarui: 1 Januari 2027*
 
 ## 1. Penerimaan Ketentuan
 
 Dengan mengakses dan menggunakan situs web PBJ Komplit ("Situs"), Anda menyetujui untuk terikat oleh Ketentuan Penggunaan ini. Jika Anda tidak menyetujui ketentuan ini, Anda tidak diperkenankan menggunakan Situs ini.
+
+PBJ Komplit dimiliki oleh Seto Elkahfi dan didistribusikan oleh Splitfire AB, Swedia. Ketentuan Penggunaan ini merupakan perjanjian antara Anda dan Splitfire AB. Jika Ketentuan ini menyebut hak atau kewajiban PBJ Komplit, hak dan kewajiban tersebut dipegang oleh Splitfire AB.
 
 ## 2. Perubahan Ketentuan
 
@@ -31,7 +33,7 @@ Anda dilarang untuk:
 ## 4. Kekayaan Intelektual
 
 ### 4.1 Hak Cipta
-Semua konten yang tersedia di Situs ini, termasuk tetapi tidak terbatas pada teks, grafik, logo, ikon, gambar, klip audio, unduhan digital, dan kompilasi data, adalah milik PepakBasaJawa atau pemberi lisensinya dan dilindungi oleh hukum hak cipta Indonesia dan internasional.
+Semua konten yang tersedia di Situs ini, termasuk tetapi tidak terbatas pada teks, grafik, logo, ikon, gambar, klip audio, unduhan digital, dan kompilasi data, adalah milik Seto Elkahfi atau pemberi lisensinya dan dilindungi oleh hukum hak cipta Indonesia dan internasional.
 
 ### 4.2 Lisensi Penggunaan
 PBJ Komplit memberikan Anda lisensi terbatas, non-eksklusif, tidak dapat dialihkan, dan dapat dibatalkan untuk mengakses dan menggunakan konten Situs untuk tujuan pribadi dan non-komersial. Anda tidak boleh mereproduksi, mendistribusikan, memodifikasi, atau membuat karya turunan dari konten Situs tanpa izin tertulis dari PBJ Komplit.
@@ -50,11 +52,11 @@ PBJ Komplit tidak menjamin bahwa Situs akan bebas dari kesalahan, tidak tergangg
 
 ## 7. Batasan Tanggung Jawab
 
-PBJ Komplit tidak bertanggung jawab atas kerugian langsung, tidak langsung, insidental, konsekuensial, atau khusus yang timbul dari atau terkait dengan penggunaan atau ketidakmampuan menggunakan Situs ini.
+Splitfire AB tidak bertanggung jawab atas kerugian langsung, tidak langsung, insidental, konsekuensial, atau khusus yang timbul dari atau terkait dengan penggunaan atau ketidakmampuan menggunakan Situs ini.
 
 ## 8. Ganti Rugi
 
-Anda setuju untuk mengganti rugi dan membebaskan PBJ Komplit, afiliasinya, dan masing-masing direktur, petugas, karyawan, dan agennya dari dan terhadap klaim, tuntutan, kewajiban, kerusakan, kerugian, dan pengeluaran apa pun yang timbul dari penggunaan Situs oleh Anda atau pelanggaran Ketentuan Penggunaan ini.
+Anda setuju untuk mengganti rugi dan membebaskan Splitfire AB, afiliasinya, dan masing-masing direktur, petugas, karyawan, dan agennya dari dan terhadap klaim, tuntutan, kewajiban, kerusakan, kerugian, dan pengeluaran apa pun yang timbul dari penggunaan Situs oleh Anda atau pelanggaran Ketentuan Penggunaan ini.
 
 ## 9. Hukum yang Berlaku
 

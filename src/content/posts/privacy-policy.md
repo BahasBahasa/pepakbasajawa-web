@@ -5,11 +5,13 @@ pubDate: '2025-07-12'
 
 # Kebijakan Privasi PBJ Komplit
 
-*Terakhir diperbarui: 12 Juli 2023*
+*Terakhir diperbarui: 1 Januari 2027*
 
 ## Pendahuluan
 
 Selamat datang di PBJ Komplit Kami menghargai kepercayaan Anda dan berkomitmen untuk melindungi privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi yang Anda berikan saat menggunakan situs web kami.
+
+PBJ Komplit dimiliki oleh Seto Elkahfi dan didistribusikan oleh Splitfire AB, Swedia.
 
 ## Tidak Ada Pengumpulan Data
 
